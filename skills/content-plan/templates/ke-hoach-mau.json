@@ -1,0 +1,42 @@
+{
+  "tong_quan": {
+    "cua_hang": "Gia dụng An Gia",
+    "ngay_bat_dau": "04/01/2027",
+    "muc_tieu_thang": "Tăng tương tác và tin nhắn hỏi mua nhóm chảo, nồi",
+    "kenh": "Facebook, TikTok, Shopee Feed",
+    "nang_luc_moi_tuan": "8 bài viết, 4 video",
+    "nguoi_duyet": "[Chờ bổ sung]",
+    "trang_thai": "Chờ duyệt",
+    "ghi_chu_can_lich": "Ví dụ: dời SP-T1-02 từ thứ Ba sang thứ Năm vì thứ Ba đã có 2 bài AG03"
+  },
+  "tru_cot": [
+    {"ten": "Sản phẩm trong căn bếp", "muc_dich": "Giới thiệu công dụng sản phẩm", "ty_le_ke_hoach": "35%", "dang_bai": "A"},
+    {"ten": "Mẹo bếp, cách dùng và bảo quản", "muc_dich": "Mang lại giá trị, giữ người theo dõi", "ty_le_ke_hoach": "30%", "dang_bai": "B"}
+  ],
+  "lich": [
+    {
+      "ma_bai": "FB-T1-01",
+      "tuan": 1,
+      "ngay": "04/01/2027",
+      "thu": "Thứ Hai",
+      "khung_gio": "20:00 (đề xuất, cần kiểm chứng)",
+      "kenh": "Facebook",
+      "tru_cot": "Mẹo bếp, cách dùng và bảo quản",
+      "dang_bai": "B: Mẹo dùng",
+      "ma_sp": "AG01",
+      "y_tuong": "Giữ lớp chống dính bền: không dùng dụng cụ kim loại, không đun chảo rỗng ở nhiệt độ cao",
+      "cau_mo_dau": "Lớp chống dính của chảo nhanh trầy: phần lớn do thói quen khi nấu.",
+      "dinh_dang": "Album 3 ảnh",
+      "muc_tieu": "Tương tác",
+      "kpi": "Lượt tương tác, lượt lưu bài",
+      "muc_tieu_kpi": "[Chờ bổ sung]",
+      "co_so_kpi": "Chưa có số liệu nền",
+      "tai_su_dung_tu": "",
+      "nguon_du_lieu": "01_san-pham.xlsx, sheet Sản phẩm, dòng 5; 03_chinh-sach-ban-hang.pdf, mục 3.4",
+      "trang_thai": "Chờ duyệt"
+    }
+  ],
+  "cau_hoi_mo": [
+    "Giá khuyến mãi trong 01_san-pham.xlsx hết hạn theo sheet Ghi chú trước ngày bắt đầu kế hoạch. Tháng 1 có chương trình khuyến mãi mới không?"
+  ]
+}
